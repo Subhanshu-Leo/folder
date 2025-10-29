@@ -1,0 +1,39 @@
+{
+  "task": "Task 5: Cross-lingual IR (en-simple -> fr)",
+  "timestamp": "2025-10-28T23:54:30.478242",
+  "metrics": {
+    "bm25": {
+      "NDCG@10": 0.0,
+      "MRR@10": 0.0,
+      "Recall@100": 0.0
+    },
+    "mbert": {
+      "NDCG@10": 0.0,
+      "MRR@10": 0.0,
+      "Recall@100": 0.022666666666666665
+    },
+    "triplet": {
+      "NDCG@10": 0.0,
+      "MRR@10": 0.0,
+      "Recall@100": 0.015166666666666667
+    },
+    "infonce": {
+      "NDCG@10": 0.0,
+      "MRR@10": 0.0,
+      "Recall@100": 0.015666666666666666
+    }
+  },
+  "additional_info": {
+    "source_lang": "en-simple",
+    "target_lang": "fr",
+    "vocab_size_source": 1029,
+    "vocab_size_target": 3000,
+    "T_shape": "1029 x 3000",
+    "A_shape": "1029 x 300",
+    "B_shape": "3000 x 300",
+    "rank": 300,
+    "epochs": 30,
+    "num_queries": 500,
+    "num_documents": 5000
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "task": "Task 5: Cross-lingual IR (Simulated)",
+  "timestamp": "2025-10-29T10:18:03.654445",
+  "metrics": {
+    "triplet": {
+      "NDCG@10": 0.003333333333333333,
+      "MRR@10": 0.002857142857142857,
+      "Recall@100": 0.02625
+    },
+    "infonce": {
+      "NDCG@10": 0.008956841380337753,
+      "MRR@10": 0.00554861111111111,
+      "Recall@100": 0.04125
+    }
+  },
+  "additional_info": {
+    "note": "Simulated cross-lingual by splitting vocabulary",
+    "vocab_size_A": 2500,
+    "vocab_size_B": 2500,
+    "rank": 100,
+    "epochs": 10
+  }
+}

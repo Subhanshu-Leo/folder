@@ -1,0 +1,23 @@
+{
+  "task": "Task 3: WordNet Constraints",
+  "timestamp": "2025-10-27T07:55:00.024205",
+  "metrics": {
+    "triplet": {
+      "NDCG@10": 0.2791389232530378,
+      "MRR@10": 0.23981408730158732,
+      "Recall@100": 0.48425
+    },
+    "infonce": {
+      "NDCG@10": 0.29361293828665636,
+      "MRR@10": 0.24635615079365078,
+      "Recall@100": 0.48425
+    }
+  },
+  "additional_info": {
+    "constraints": "synonyms, hypernyms, hyponyms",
+    "mask_density": 0.00117104,
+    "vocab_size": 5000,
+    "rank": 100,
+    "epochs": 10
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "task": "Task 4: Word2Vec/GloVe Constraints",
+  "timestamp": "2025-10-27T08:25:32.331081",
+  "metrics": {
+    "triplet": {
+      "NDCG@10": 0.284211115143257,
+      "MRR@10": 0.23962718253968252,
+      "Recall@100": 0.48675
+    },
+    "infonce": {
+      "NDCG@10": 0.285723022658223,
+      "MRR@10": 0.23887797619047618,
+      "Recall@100": 0.48
+    }
+  },
+  "additional_info": {
+    "embedding_source": "GloVe",
+    "k_neighbors": 10,
+    "mask_density": 0.0026418,
+    "vocab_size": 5000,
+    "rank": 100,
+    "epochs": 10
+  }
+}
