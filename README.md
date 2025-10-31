@@ -79,8 +79,3 @@ This implementation was developed with assistance from Claude (Anthropic) for:
 - Debugging
 
 All experiments, analysis, and report writing were conducted independently.
-
-## License
-
-Academic use only - CS6101 Assignment
-EOF
