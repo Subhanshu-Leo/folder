@@ -1,4 +1,4 @@
-cat > README.md << 'EOF'
+
 # CS6101 Programming Assignment 2: Improved Sparse Retrieval
 
 Implementation of sparse retrieval methods with neural translation matrices for information retrieval.
@@ -9,11 +9,11 @@ This project explores extensions to sparse retrieval (BM25) using learnable tran
 
 ## Tasks Completed
 
-- ✅ **Task 1**: BM25 and BERT baselines
-- ✅ **Task 2**: Translation matrix T = A^T A (ranks: 50, 100, 200)
-- ✅ **Task 3**: WordNet-guided constraints
-- ✅ **Task 4**: GloVe-guided constraints  
-- ✅ **Task 5**: Cross-lingual IR (extra credit)
+-  **Task 1**: BM25 and BERT baselines
+-  **Task 2**: Translation matrix T = A^T A (ranks: 50, 100, 200)
+-  **Task 3**: WordNet-guided constraints
+-  **Task 4**: GloVe-guided constraints  
+-  **Task 5**: Cross-lingual IR (extra credit)
 
 ## Key Results
 
